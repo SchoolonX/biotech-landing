@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Biotechnology in 90 Days — CBSE Class 12 | School on X</title>
+<meta name="description" content="The whole CBSE Class 12 Biotechnology syllabus as a book, an image-book, an audiobook and a video course. 90 concepts, one a day. Understand — don't memorise." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,500&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#143026; --green:#0a7d5a; --green-d:#06513b; --paper:#f7f1e4; --paper-2:#efe6d2;
+  --coral:#f0613e; --coral-d:#d44a29; --gold:#e7b73a; --muted:#5d6b62; --line:#d9cdb4;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Hanken Grotesk',sans-serif;background:var(--paper);color:var(--ink);
+  line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  background-image:radial-gradient(circle at 1px 1px, rgba(20,48,38,.05) 1px, transparent 0);
+  background-size:22px 22px;
+}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.serif{font-family:'Fraunces',serif}
+a{color:inherit}
+.btn{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:1.02rem;
+  padding:15px 26px;border-radius:999px;text-decoration:none;border:2px solid transparent;
+  transition:transform .15s ease, box-shadow .15s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:var(--coral);color:#fff;box-shadow:0 8px 22px rgba(240,97,62,.35)}
+.btn-wa:hover{box-shadow:0 12px 28px rgba(240,97,62,.45)}
+.btn-ghost{background:transparent;color:var(--green-d);border-color:var(--green)}
+.btn-ghost:hover{background:var(--green);color:#fff}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(8px);
+  background:rgba(247,241,228,.82);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-family:'Fraunces';font-weight:900;font-size:1.25rem;letter-spacing:-.01em}
+.brand small{font-family:'Hanken Grotesk';font-weight:600;color:var(--green);font-size:.7rem;
+  letter-spacing:.18em;text-transform:uppercase;display:block;margin-top:-4px}
+.nav .btn{padding:10px 20px;font-size:.92rem}
+
+/* hero */
+.hero{position:relative;padding:78px 0 60px;overflow:hidden}
+.eyebrow{display:inline-block;font-weight:700;letter-spacing:.22em;text-transform:uppercase;
+  font-size:.74rem;color:var(--green);background:rgba(10,125,90,.09);
+  padding:7px 14px;border-radius:999px;margin-bottom:22px}
+.hero h1{font-size:clamp(2.5rem,6.2vw,4.6rem);line-height:1.02;font-weight:900;letter-spacing:-.02em}
+.hero h1 em{font-style:italic;color:var(--green);font-weight:500}
+.hero p.lead{font-size:clamp(1.05rem,2vw,1.32rem);color:var(--muted);max-width:620px;margin:24px 0 32px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.cta-note{font-size:.85rem;color:var(--muted);margin-top:14px}
+.helix{position:absolute;right:-40px;top:40px;width:320px;height:560px;opacity:.5;pointer-events:none}
+@media(max-width:820px){.helix{display:none}}
+
+/* trust strip */
+.trust{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--line);border-radius:16px;
+  background:#fffdf7;margin-top:54px;overflow:hidden}
+.trust div{flex:1 1 25%;min-width:140px;padding:18px 20px;text-align:center;border-right:1px solid var(--line)}
+.trust div:last-child{border-right:0}
+.trust b{font-family:'Fraunces';font-size:1.7rem;font-weight:900;display:block;color:var(--green-d)}
+.trust span{font-size:.82rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+
+/* sections */
+section{padding:64px 0}
+.kicker{font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:.74rem;color:var(--coral);margin-bottom:12px}
+h2{font-size:clamp(1.9rem,4vw,2.9rem);font-weight:900;line-height:1.08;letter-spacing:-.015em;max-width:18ch}
+.sub{color:var(--muted);font-size:1.08rem;max-width:60ch;margin-top:14px}
+
+/* problem */
+.problem{background:var(--ink);color:var(--paper);border-radius:28px;padding:54px 44px;margin:0 24px}
+.problem h2{color:var(--paper)} .problem .sub{color:#b9c7bd}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
+.pgrid .p{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:24px}
+.pgrid .p b{font-family:'Fraunces';font-size:1.15rem;color:var(--gold)}
+.pgrid .p p{color:#b9c7bd;font-size:.96rem;margin-top:8px}
+@media(max-width:760px){.pgrid{grid-template-columns:1fr}}
+
+/* formats */
+.formats{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:40px}
+.fcard{background:#fffdf7;border:1px solid var(--line);border-radius:20px;padding:30px;
+  position:relative;transition:transform .18s ease, box-shadow .18s ease}
+.fcard:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(20,48,38,.10)}
+.fcard .ico{font-size:2.1rem}
+.fcard h3{font-size:1.5rem;font-weight:600;margin:12px 0 4px}
+.fcard .amt{color:var(--coral-d);font-weight:700;font-size:.92rem;letter-spacing:.04em}
+.fcard p{color:var(--muted);margin-top:10px;font-size:.97rem}
+@media(max-width:760px){.formats{grid-template-columns:1fr}}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:38px}
+.why .w{padding:22px;border-left:3px solid var(--green);background:rgba(10,125,90,.05);border-radius:0 12px 12px 0}
+.why .w b{font-family:'Fraunces';font-size:1.1rem;display:block;margin-bottom:6px}
+.why .w span{color:var(--muted);font-size:.92rem}
+@media(max-width:760px){.why{grid-template-columns:1fr 1fr}}
+
+/* price */
+.price{background:linear-gradient(160deg,var(--green-d),var(--green));color:#fff;border-radius:28px;
+  padding:54px 44px;margin:0 24px;text-align:center;position:relative;overflow:hidden}
+.price h2{color:#fff;margin:0 auto}
+.pricecard{background:#fffdf7;color:var(--ink);max-width:420px;margin:30px auto 0;border-radius:20px;padding:34px;text-align:left;box-shadow:0 24px 60px rgba(0,0,0,.25)}
+.pricecard .tag{font-weight:700;color:var(--green);text-transform:uppercase;letter-spacing:.12em;font-size:.74rem}
+.pricecard .amt{font-family:'Fraunces';font-size:3rem;font-weight:900;line-height:1;margin:8px 0}
+.pricecard .amt small{font-size:1rem;color:var(--muted);font-weight:600}
+.pricecard ul{list-style:none;margin:18px 0;display:grid;gap:9px}
+.pricecard li{padding-left:26px;position:relative;font-size:.96rem}
+.pricecard li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:900}
+.bundle{margin-top:14px;font-size:.92rem;color:#cfe8dd}
+.pricecard .btn-wa{width:100%;justify-content:center;margin-top:6px}
+
+/* faq */
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{font-family:'Fraunces';font-size:1.18rem;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--green);font-weight:700}
+.faq details[open] summary::after{content:"−"}
+.faq p{color:var(--muted);margin-top:12px;max-width:70ch}
+
+/* footer cta */
+.foot{background:var(--ink);color:var(--paper);text-align:center;padding:70px 24px}
+.foot h2{color:var(--paper);margin:0 auto 10px}
+.foot p{color:#b9c7bd;margin-bottom:26px}
+.foot .fine{margin-top:34px;font-size:.8rem;color:#76867b}
+
+/* sticky mobile cta */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;
+  padding:12px 16px;background:rgba(247,241,228,.95);backdrop-filter:blur(8px);border-top:1px solid var(--line)}
+.sticky .btn-wa{width:100%;justify-content:center}
+@media(max-width:680px){.sticky{display:block} body{padding-bottom:78px}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease, transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+</style>
+</head>
+<body>
+
+<nav class="nav"><div class="wrap">
+  <div class="brand">School&nbsp;on&nbsp;X<small>Grade Gala</small></div>
+  <a class="btn btn-wa" href="#get">Enroll on WhatsApp</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <svg class="helix" viewBox="0 0 120 220" fill="none" stroke="#0a7d5a" stroke-width="2" opacity="0.55">
+    <g>
+      <path d="M30 0 C90 30 90 50 30 80 C90 110 90 130 30 160 C90 190 90 210 30 240"/>
+      <path d="M90 0 C30 30 30 50 90 80 C30 110 30 130 90 160 C30 190 30 210 90 240"/>
+      <line x1="36" y1="14" x2="84" y2="14"/><line x1="48" y1="28" x2="72" y2="28"/>
+      <line x1="48" y1="52" x2="72" y2="52"/><line x1="36" y1="66" x2="84" y2="66"/>
+      <line x1="36" y1="94" x2="84" y2="94"/><line x1="48" y1="108" x2="72" y2="108"/>
+      <line x1="48" y1="132" x2="72" y2="132"/><line x1="36" y1="146" x2="84" y2="146"/>
+      <line x1="36" y1="174" x2="84" y2="174"/><line x1="48" y1="188" x2="72" y2="188"/>
+    </g>
+  </svg>
+  <span class="eyebrow reveal">CBSE Class 12 · Biotechnology</span>
+  <h1 class="reveal d1">See it. Hear it. Read it.<br>Finally <em>understand</em> it.</h1>
+  <p class="lead reveal d2">The entire Class 12 Biotechnology syllabus — as a book you read, a picture-book you scan, an audiobook you hear, and a video course you watch. <b>90 concepts, one a day.</b> Don't memorise. Understand.</p>
+  <div class="cta-row reveal d3">
+    <a class="btn btn-wa" href="#get">💬 Enroll on WhatsApp</a>
+    <a class="btn btn-ghost" href="#formats">See what's inside</a>
+  </div>
+  <p class="cta-note reveal d4">Finish the whole syllabus in 90 days · English medium · ⅓ the cost of tuition</p>
+
+  <div class="trust reveal d4">
+    <div><b>90</b><span>Concepts</span></div>
+    <div><b>4</b><span>Formats</span></div>
+    <div><b>90</b><span>Days</span></div>
+    <div><b>₹4,999</b><span>One subject</span></div>
+  </div>
+</div></header>
+
+<section><div class="problem reveal">
+  <span class="kicker" style="color:var(--gold)">The problem every Class 12 parent knows</span>
+  <h2>Tuition is expensive. Rote notes don't stick. Boards are 90 days away.</h2>
+  <p class="sub">Your child sits in coaching for hours and still says "I don't get the concept." You pay ₹10,000 a month for it. We built the opposite: a calm, self-paced way to actually <i>understand</i> — in whatever form your child learns best.</p>
+  <div class="pgrid">
+    <div class="p"><b>Reads better?</b><p>A clean 200-page concept book — plain-English explanations, no fluff.</p></div>
+    <div class="p"><b>Visual learner?</b><p>An image-book — every concept as one clear diagram with a quick-recap card.</p></div>
+    <div class="p"><b>Learns by listening?</b><p>A 12-hour audiobook for the bus, the walk, the revision night.</p></div>
+  </div>
+</div></section>
+
+<section id="formats"><div class="wrap">
+  <span class="kicker reveal">One concept · four ways to learn it</span>
+  <h2 class="reveal">Every concept, in the format that finally clicks.</h2>
+  <p class="sub reveal">The same 90 concepts, built four times over — so your child can read it, see it, hear it, or watch it. Whatever makes it stick.</p>
+  <div class="formats">
+    <div class="fcard reveal d1"><div class="ico">📕</div><h3>The Book</h3><div class="amt">~200 PAGES</div><p>Clear, exam-ready explanations of all 90 concepts. The one to read and underline.</p></div>
+    <div class="fcard reveal d2"><div class="ico">📘</div><h3>The Image-book</h3><div class="amt">~180 PAGES</div><p>Each concept as a single clean diagram + a quick-recap card. Revise a chapter in a glance.</p></div>
+    <div class="fcard reveal d3"><div class="ico">🎧</div><h3>The Audiobook</h3><div class="amt">~12 HOURS</div><p>Listen on the commute, on a walk, the night before. Revision without a screen.</p></div>
+    <div class="fcard reveal d4"><div class="ico">🎬</div><h3>The Video Course</h3><div class="amt">~6 HOURS</div><p>Watch the concept come alive — 90 short, focused videos. One a day.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="kicker reveal">Why families choose it over an app or a tuition</span>
+  <h2 class="reveal">Not a rented app. A course you own.</h2>
+  <div class="why">
+    <div class="w reveal d1"><b>You own it</b><span>Not a subscription you lose. Yours to keep and revise.</span></div>
+    <div class="w reveal d2"><b>Self-paced</b><span>No timetable, no live-class stress. One concept a day, on your time.</span></div>
+    <div class="w reveal d3"><b>Multimodal</b><span>Read, see, hear, watch. Built for how your child actually learns.</span></div>
+    <div class="w reveal d4"><b>⅓ the cost</b><span>A season of tuition is ₹30,000. This is a fraction of that.</span></div>
+  </div>
+</div></section>
+
+<section id="get"><div class="price reveal">
+  <span class="kicker" style="color:var(--gold)">Start today</span>
+  <h2>Begin the 90-day journey.</h2>
+  <div class="pricecard">
+    <div class="tag">Biotechnology · Class 12</div>
+    <div class="amt">₹4,999 <small>/ one subject</small></div>
+    <ul>
+      <li>200-page concept Book</li>
+      <li>180-page Image-book</li>
+      <li>12-hour Audiobook</li>
+      <li>6-hour Video Course</li>
+      <li>All 90 concepts · own it forever</li>
+    </ul>
+    <a class="btn btn-wa" href="https://wa.me/917674944897?text=Hi!%20I%27d%20like%20to%20enroll%20in%20the%20Class%2012%20Biotechnology%2090-Day%20Course." target="_blank" rel="noopener">💬 Enroll on WhatsApp</a>
+    <p class="bundle">Want all 6 subjects? Get the full Class 12 bundle for <b>₹9,999</b>.</p>
+  </div>
+</div></section>
+
+<section class="faq"><div class="wrap">
+  <span class="kicker reveal">Questions parents ask</span>
+  <h2 class="reveal" style="margin-bottom:20px">Good to know.</h2>
+  <details class="reveal"><summary>Is this aligned to the CBSE syllabus?</summary><p>Yes — all 90 concepts map to the NCERT / CBSE Class 12 Biotechnology syllabus, built for the board exam.</p></details>
+  <details class="reveal"><summary>How does my child receive it?</summary><p>You enroll on WhatsApp, and we give you access to the full course — book, image-book, audiobook and video course — to use at your own pace over 90 days.</p></details>
+  <details class="reveal"><summary>Is it live classes?</summary><p>No. It's a self-paced course you own — no fixed timetable, no pressure. One concept a day, whenever suits your child.</p></details>
+  <details class="reveal"><summary>What about the other subjects?</summary><p>The full Class 12 set covers six subjects. Take one for ₹4,999, or the complete bundle for ₹9,999.</p></details>
+</div></section>
+
+<footer class="foot">
+  <h2>Ninety days. One concept a day.<br>The whole syllabus, understood.</h2>
+  <p>Join the families already learning the calm way.</p>
+  <a class="btn btn-wa" href="https://wa.me/917674944897?text=Hi!%20I%27d%20like%20to%20enroll%20in%20the%20Class%2012%20Biotechnology%2090-Day%20Course." target="_blank" rel="noopener">💬 Enroll on WhatsApp</a>
+  <div class="fine">School on X · Grade Gala — CBSE Class 12 Biotechnology · 90-Day Concept Course</div>
+</footer>
+
+<div class="sticky"><a class="btn btn-wa" href="#get">💬 Enroll on WhatsApp · ₹4,999</a></div>
+
+<script>
+const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
